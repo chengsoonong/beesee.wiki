@@ -1,5 +1,13 @@
 # Bee species identification
 
+## Datasets
+
+Insect image classification at Paris-Saclay data-science challenge
+http://www.spipoll.org/
+
+Blog post by winning team:
+http://blog.heuritech.com/2015/10/27/first-on-insect-image-classification-at-paris-saclay-data-science-challenge/
+
 ## Bee species classification
 
 A model for bee species identification:
